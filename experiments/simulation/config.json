@@ -1,0 +1,80 @@
+{
+  "domain": {
+    "Lx": 1.0,
+    "Nx": 256
+  },
+  "time": {
+    "dt": 0.002,
+    "warmup_steps": 120,
+    "steps": 720,
+    "record_every": 2
+  },
+  "dynamics": {
+    "carrier_diffusion": 0.028,
+    "carrier_diffusion_disorder_strength": 0.025,
+    "screening_drift_strength": -0.08,
+    "trap_capture_rate": 2400.0,
+    "trap_release_rate": 75.0,
+    "monomolecular_recombination_rate": 0.22,
+    "bimolecular_recombination_rate": 0.28,
+    "trap_capacity_base": 0.35,
+    "trap_capacity_disorder_strength": 0.03,
+    "recombination_disorder_strength": 0.02,
+    "disorder_smooth_sigma_cells": 18.0,
+    "ionic_diffusion": 0.001,
+    "ionic_relax_time": 0.04,
+    "ionic_carrier_coupling": 0.6,
+    "ionic_trap_coupling": 0.18,
+    "pulse_center_fraction": 0.42,
+    "pulse_center_jitter_fraction": 0.08,
+    "pulse_width_fraction": 0.05,
+    "pulse_width_jitter_fraction": 0.15,
+    "pulse_amplitude": 2.1,
+    "pulse_amplitude_jitter_fraction": 0.18,
+    "pulse_time_envelope_power": 1.5,
+    "initial_trap_fill_fraction": 0.08,
+    "background_carrier_density": 0.005,
+    "max_carrier_density": 4.0,
+    "max_abs_screening": 3.0,
+    "cfl_safety": 0.2
+  },
+  "acquisition": {
+    "exposure": {
+      "window_frames": 3
+    },
+    "blur": {
+      "sigma_cells": 1.5
+    },
+    "sensitivity": {
+      "seed": 789,
+      "smooth_sigma_cells": 18.0,
+      "strength": 0.06,
+      "clip_min": 0.85,
+      "clip_max": 1.15
+    },
+    "noise": {
+      "seed": 123,
+      "dark_offset": 0.0,
+      "shot_sigma_rel": 0.0003474091208772733,
+      "readout_sigma_abs": 5.790152014621222e-05
+    },
+    "saturation": {
+      "min": 0.0,
+      "max": 3.8
+    }
+  },
+  "dataset": {
+    "runs": 12,
+    "split": {
+      "train": 8,
+      "val": 2,
+      "test": 2
+    },
+    "base_seed": 0
+  },
+  "discovery": {
+    "run": 0,
+    "t_min": 0.28,
+    "t_max": 0.9
+  }
+}
